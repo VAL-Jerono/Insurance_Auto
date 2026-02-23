@@ -68,6 +68,11 @@ A comprehensive **75-cell production notebook** documenting the complete data sc
 | **Integrated System** | Combined Pipeline | Multi-metric | **Various** | 91 MB |
 
 ### Model 1: Churn Prediction (Customer Retention)
+
+#### Model Output Analysis
+![Churn Model Evaluation](model_outputs/churn_model_evaluation.png)
+![Churn Feature Importance](model_outputs/churn_feature_importance.png)
+
 ```
 📊 Performance Metrics:
    - ROC-AUC:   0.8291
@@ -89,6 +94,11 @@ A comprehensive **75-cell production notebook** documenting the complete data sc
 ```
 
 ### Model 2: Lifecycle Claim Probability
+
+#### Model Output Analysis
+![Claims Model Evaluation](model_outputs/claims_model_evaluation.png)
+![Claims Feature Importance](model_outputs/claims_feature_importance.png)
+
 ```
 📊 Performance Metrics:
    - ROC-AUC:   0.8792
@@ -138,14 +148,21 @@ A comprehensive **75-cell production notebook** documenting the complete data sc
    - Consistent risk scoring across models
 ```
 
-### Model Files
-```
-models/
-├── churn_model_20251209_094706.pkl           # 80 MB - Churn prediction
-├── lifecycle_claim_model_20251209_094706.pkl # 1.7 MB - Claims probability
-├── survival_model_20251209_094706.pkl        # 9.5 MB - Survival analysis
-└── insurance_ml_system_20251209_094706.pkl   # 91 MB - Combined system
-```
+---
+
+## 📈 **Strategy & Optimization Insights**
+
+Leveraging our ML models, we've derived actionable business strategies:
+
+#### 1. Customer Lifetime Value (CLV) & Pricing Optimization
+![CLV Analysis](model_outputs/clv_analysis.png)
+![Pricing Optimization](model_outputs/pricing_optimization.png)
+*Insights: Identifying high-value customer segments and optimizing premium rates to balance retention with profitability.*
+
+#### 2. Renewal Risk & Segment Migration
+![Renewal Risk Analysis](model_outputs/renewal_risk_analysis.png)
+![Segment Migration](model_outputs/segment_migration.png)
+*Insights: Tracking how customers move between risk segments over time and proactively managing renewal risks.*
 
 ---
 
@@ -286,27 +303,29 @@ User Query → Embedding → FAISS Search → Top-K Documents → LLM Context �
 
 ## 📊 **Exploratory Data Analysis**
 
-### 14 Production Visualizations
+### Key Visualizations
 
-All visualizations saved to `/visualizations/` folder:
+All visualizations are saved in the [visualizations/](visualizations/) folder. Here are some of the key insights from our analysis:
 
-| # | Visualization | Key Insights |
-|---|--------------|--------------|
-| 1 | `01_portfolio_churn_distribution.png` | 19.2% churn rate, 80.8% retention |
-| 2 | `02_claims_distribution.png` | 18.6% claims rate, avg €583/claim |
-| 3 | `03_age_distribution.png` | Peak age 35-45, right-skewed |
-| 4 | `04_churn_by_age_group.png` | Highest churn in 18-25 segment |
-| 5 | `05_gender_analysis.png` | Male 62%, Female 38% |
-| 6 | `05_seniority_channel_analysis.png` | Distribution by sales channel |
-| 7 | `06_vehicle_risk_fuel_analysis.png` | Diesel highest risk, Petrol most common |
-| 8 | `06_vehicle_usage_analysis.png` | Private vs Commercial use |
-| 9 | `07_premium_analysis.png` | €315.89 average premium |
-| 10 | `08_time_series_analysis.png` | Monthly trends 2013-2019 |
-| 11 | `09_vehicle_value_power.png` | Value-power correlation |
-| 12 | `10_correlation_heatmap.png` | Feature correlations |
-| 13 | `11_claims_severity_analysis.png` | Severity distribution |
-| 14 | `12_claims_type_analysis.png` | 9 claim types breakdown |
-| 15 | `13_claims_cost_by_type.png` | Cost by claim category |
+#### 1. Portfolio Churn & Claims Distribution
+![Portfolio Churn Distribution](visualizations/01_portfolio_churn_distribution.png)
+![Claims Distribution](visualizations/02_claims_distribution.png)
+*Insights: 19.2% churn rate and 18.6% claims rate across the portfolio.*
+
+#### 2. Demographics & Risk Analysis
+![Churn by Age Group](visualizations/04_churn_by_age_group.png)
+![Age Distribution](visualizations/03_age_distribution.png)
+*Insights: Highest churn rates observed in the 18-25 age segment.*
+
+#### 3. Financial & Correlation Analysis
+![Premium Analysis](visualizations/07_premium_analysis.png)
+![Correlation Heatmap](visualizations/10_correlation_heatmap.png)
+*Description: Understanding the drivers of premium costs and feature dependencies.*
+
+#### 4. Claims & Operational Distribution
+![Claims Severity Analysis](visualizations/11_claims_severity_analysis.png)
+![Distribution Channel](visualizations/05b_distribution_channel.png)
+*Description: Distribution of claims severity and performance across different distribution channels.*
 
 ---
 

@@ -3,3 +3,12 @@ vector_db
 .xlsx
 .csv
 .venv
+*.csv
+*.parquet
+*.pkl
+*.h5
+*.zip
+*.tar.gz
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
