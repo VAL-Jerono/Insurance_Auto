@@ -308,23 +308,23 @@ User Query → Embedding → FAISS Search → Top-K Documents → LLM Context �
 All visualizations are saved in the [visualizations/](visualizations/) folder. Here are some of the key insights from our analysis:
 
 #### 1. Portfolio Churn & Claims Distribution
-![Portfolio Churn Distribution](visualizations/01_portfolio_churn_distribution.png)
-![Claims Distribution](visualizations/02_claims_distribution.png)
+![Portfolio Churn Distribution](automobile_claims/visualizations/01_portfolio_churn_distribution.png)
+![Claims Distribution](automobile_claims/visualizations/02_claims_distribution.png)
 *Insights: 19.2% churn rate and 18.6% claims rate across the portfolio.*
 
 #### 2. Demographics & Risk Analysis
-![Churn by Age Group](visualizations/04_churn_by_age_group.png)
-![Age Distribution](visualizations/03_age_distribution.png)
+![Churn by Age Group](automobile_claims/visualizations/04_churn_by_age_group.png)
+![Age Distribution](automobile_claims/visualizations/03_age_distribution.png)
 *Insights: Highest churn rates observed in the 18-25 age segment.*
 
 #### 3. Financial & Correlation Analysis
-![Premium Analysis](visualizations/07_premium_analysis.png)
-![Correlation Heatmap](visualizations/10_correlation_heatmap.png)
+![Premium Analysis](automobile_claims/visualizations/07_premium_analysis.png)
+![Correlation Heatmap](automobile_claims/visualizations/10_correlation_heatmap.png)
 *Description: Understanding the drivers of premium costs and feature dependencies.*
 
 #### 4. Claims & Operational Distribution
-![Claims Severity Analysis](visualizations/11_claims_severity_analysis.png)
-![Distribution Channel](visualizations/05b_distribution_channel.png)
+![Claims Severity Analysis](automobile_claims/visualizations/11_claims_severity_analysis.png)
+![Distribution Channel](automobile_claims/visualizations/05b_distribution_channel.png)
 *Description: Distribution of claims severity and performance across different distribution channels.*
 
 ---
