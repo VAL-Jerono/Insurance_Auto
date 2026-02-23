@@ -1,0 +1,18 @@
+# Streamlit Deployment Requirements
+# For Insurance Customer Success Platform
+
+# Core
+streamlit==1.31.0
+pandas==2.2.0
+numpy==1.26.3
+
+# Visualization
+plotly==5.18.0
+
+# RAG System (Optional - for Smart Search feature)
+langchain==0.3.27
+langchain-community==0.3.30
+faiss-cpu==1.12.0
+
+# Note: The app will work without RAG dependencies,
+# but Smart Search feature will be disabled
