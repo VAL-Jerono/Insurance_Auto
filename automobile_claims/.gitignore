@@ -1,8 +1,8 @@
-venv
-vector_db
+venv/
+vector_db/
 .xlsx
 .csv
-.venv
+.venv/
 *.csv
 *.parquet
 *.pkl
